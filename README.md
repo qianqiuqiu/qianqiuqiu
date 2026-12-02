@@ -2,18 +2,10 @@
 
 ## Qianqiu
 
-I work on **LLM agents**, with a background in **digital circuit design**.
+Anime fan. I like AIGC, cycling, strolling, listening to music, and swimming.
 
-M.S. student at Peking University · B.S. from Sichuan University · Beijing.
+I also write essays and diaries, sometimes in classical style.
 
-### Now
+Hoping to head back home one day.
 
-On a random walk — enjoying time that doesn't have to be work.
-
-### Before
-
-RTL, SystemVerilog, and verification by training; agent systems — planning, tool use, evaluation — by choice. The transition is ongoing and public, bugs included.
-
-### Contact
-
-[1244883769@qq.com](mailto:1244883769@qq.com) · [qianqiuqiu.xyz](https://qianqiuqiu.xyz/)
+[qianqiuqiu.xyz](https://qianqiuqiu.xyz/)
